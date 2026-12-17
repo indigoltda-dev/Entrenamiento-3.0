@@ -1,0 +1,3 @@
+PASS: 13 sesiones, archivo original íntegro, ejercicios y series iguales, reimportación sin duplicados, 65 series, límites de descanso, aproximaciones.
+PASS: sintaxis JS comprobada por node --check.
+Pendiente: navegador, perfiles, nutrición, persistencia, instalación, offline y dispositivos físicos.
